@@ -1,0 +1,6 @@
+A consumption tax known as value-added tax (VAT) is imposed on goods and services at every step in the supply chain where value is added, from the point of initial production to the point of sale. The cost of the product less any expenses of components that have already been taxed at a prior step determines how much VAT the consumer must pay.
+Advocates claim that unlike income taxes, VAT increases government revenue without burdening rich people more. It is also thought to be less complicated and inconsistent than a conventional sales tax, with fewer compliance problems.
+How Could you check if a VAT number is valid or not?
+The [VAT number Validation API](https://vatcheck.io/) is a fully functional endpoint to validate VAT numbers and obtain comprehensive results, including the name and address of the organization.
+Businesses must pay the appropriate value-added tax (VAT) to the tax authority in the country where they do business and collect the tax from customers by altering the prices of their goods and services. VATs frequently change, thus retailers adjust their product prices to reflect these changes. In the domestic market, the VAT rates can vary from state to state.
+More Information: https://vatcheck.io/
